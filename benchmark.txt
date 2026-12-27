@@ -1,0 +1,26 @@
+
+Before changes (scenario, expected, actual, flags)
+plain matched matched []
+headers matched matched []
+commas matched review ['missing', 'unparsed']
+wrapped matched review ['missing', 'unparsed']
+page_numbers matched review ['unparsed']
+swap review review ['amount_mismatch']
+drop review review ['missing']
+duplicate review review ['duplicate', 'missing']
+unknown review review ['missing', 'unknown_id']
+raster_extra review matched []
+blank_page review review ['no_text']
+
+After changes
+plain matched matched []
+headers matched matched []
+commas matched matched []
+wrapped matched matched []
+page_numbers matched matched []
+swap review review ['amount_mismatch']
+drop review review ['missing']
+duplicate review review ['duplicate', 'missing']
+unknown review review ['missing', 'unknown_id']
+raster_extra review review ['image_content']
+blank_page review review ['no_text']
